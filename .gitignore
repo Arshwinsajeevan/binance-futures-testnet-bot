@@ -1,0 +1,50 @@
+# --------- Python ---------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+*.log
+
+# --------- Virtual Environment ---------
+venv/
+.env
+ENV/
+env/
+.venv/
+
+# --------- Environment Variables ---------
+.env
+.env.*
+!important.env.example
+
+# --------- Logs ---------
+logs/
+*.log
+
+# --------- IDE / Editor ---------
+.vscode/
+.idea/
+*.iml
+
+# --------- OS Junk ---------
+.DS_Store
+Thumbs.db
+
+# --------- Python Build / Dist ---------
+build/
+dist/
+*.spec
+
+# --------- Cache Files ---------
+.cache/
+pytest_cache/
+
+# --------- Jupyter ---------
+.ipynb_checkpoints/
+
+# --------- Backup files ---------
+*.bak
+*.tmp
